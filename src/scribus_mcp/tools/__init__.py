@@ -29,6 +29,7 @@ from scribus_mcp.tools import (
     styles,
     styling,
     text,
+    vector_import,
     verify,
 )
 
@@ -54,6 +55,7 @@ def register_all(mcp, ctx) -> None:
     escape.register(mcp, ctx)
     ad_boxes.register(mcp, ctx)
     decor.register(mcp, ctx)
+    vector_import.register(mcp, ctx)
     arrange.register(mcp, ctx)
     templates.register(mcp, ctx)
     template_search.register(mcp, ctx)
@@ -78,7 +80,7 @@ ADS_TOOLSET: tuple[str, ...] = (
     "get_selection", "format_selected_text", "set_selection_colors",
     # composed building blocks
     "create_text_box", "create_badge", "create_bullet_list", "create_label_bar",
-    "create_decor_shape", "fit_text_to_frame",
+    "create_decor_shape", "fit_text_to_frame", "place_vector",
     # primitives
     "create_rectangle", "create_ellipse", "create_line", "create_polygon",
     "create_text_frame", "create_image_frame", "load_image", "scale_image_to_frame",

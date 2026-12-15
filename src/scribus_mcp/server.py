@@ -63,6 +63,12 @@ INSTRUCTIONS = (
     "5. Before you say done: verify_document (fix every error, rerun until errors == 0), then "
     "render_preview and LOOK at the picture. For press output use export_press_pdf "
     "(PDF/X-1a default).\n"
+    "6. LOGOS / VECTOR ART FROM INKSCAPE: call the Inkscape MCP's "
+    "inkscape_file(operation='export_for_scribus', ...), then place_vector(path=<its output_path>, "
+    "x_mm, y_mm, width_mm=<its width_mm or the width you want>) (native editable vector, height follows), "
+    "then render_preview / render_page_to_image to check. If the Inkscape result's warnings mention "
+    "filters, blur or shadows, export a PNG instead and use create_image_frame, load_image and "
+    "scale_image_to_frame.\n"
     "Set SCRIBUS_MCP_TOOLSET=ads to expose a compact ~70-tool subset."
 )
 
